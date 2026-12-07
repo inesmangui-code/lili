@@ -1,0 +1,6 @@
+{
+  "name": "Lili — Multilingual Voice Assistant",
+  "description": "Won's minimalist voice assistant fluent in English, Spanish, Portuguese, and Korean.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
